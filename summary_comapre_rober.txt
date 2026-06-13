@@ -1,0 +1,17 @@
+================ SUMMARY ================
+Metric                        Original          K+J
+Max epoch budget               50000              50000             
+Early stopped                  true               true              
+Stopped epoch                  20392              31896             
+Stopped time (s)               12110.844          13723.893         
+Best epoch                     19892              31396             
+Best time (s)                  11782.904          13470.988         
+Final total loss               7.434066e-03       7.286411e-03      
+Final data loss                7.434066e-03       7.284564e-03      
+Final MAE                      4.728608e-03       4.573978e-03      
+Final MSE                      1.216144e-04       9.822433e-05      
+Final kinetic reg              8.865244e-06       5.152344e-06      
+Final Jacobian reg             2.338151e-01       1.847601e-01      
+Final NFE                      615                495               
+Final step count               102                82                
+==============================================

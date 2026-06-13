@@ -1,0 +1,12 @@
+# Julia generated files
+*.ji
+*.cov
+*.mem
+.DS_Store
+
+# Saved model/result files
+*.bson
+
+# Temporary files
+*.log
+*.tmp
