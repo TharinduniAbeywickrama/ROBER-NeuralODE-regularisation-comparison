@@ -74,9 +74,7 @@ The true ROBER system is first solved using an ODE solver to generate reference 
 Instead of directly using the known ROBER equations, the Neural ODE learns a function of the form:
 
 $$
-\frac{d[y_1, y_2, y_3]}{dt}
-=
-\text{NeuralNetwork}([y_1, y_2, y_3])
+\frac{d[y_1, y_2, y_3]}{dt} = \text{NeuralNetwork}([y_1, y_2, y_3])
 $$
 
 The learned neural network is embedded inside an ODE solver. The solver integrates the learned derivative function and produces predicted trajectories for $y_1$, $y_2$, and $y_3$.
@@ -98,13 +96,7 @@ This script compares:
 The regularised loss has the form:
 
 $$
-L_{\text{total}}
-=
-L_{\text{data}}
-+
-\lambda_J R_J
-+
-\lambda_K R_K
+L_{\text{total}} = L_{\text{data}} + \lambda_J R_J + \lambda_K R_K
 $$
 
 In this file:
@@ -135,11 +127,7 @@ This script compares:
 The regularised loss has the form:
 
 $$
-L_{\text{total}}
-=
-L_{\text{data}}
-+
-\lambda_J R_J
+L_{\text{total}} = L_{\text{data}} + \lambda_J R_J
 $$
 
 In this file:
@@ -171,12 +159,7 @@ This script also saves:
 Jacobian regularisation penalises high sensitivity of the learned vector field with respect to the state variables.
 
 $$
-R_J
-=
-\text{mean}
-\left\|
-\frac{\partial NN(y, \theta)}{\partial y}
-\right\|_F^2
+R_J = \text{mean} \left\| \frac{\partial NN(y, \theta)}{\partial y} \right\|_F^2
 $$
 
 where:
@@ -193,12 +176,7 @@ This encourages the learned dynamics to be smoother and less sensitive to small 
 Kinetic regularisation penalises very large vector-field magnitudes.
 
 $$
-R_K
-=
-\text{mean}
-\left\|
-NN(y(t), \theta)
-\right\|^2
+R_K = \text{mean} \left\| NN(y(t), \theta) \right\|^2
 $$
 
 This encourages the Neural ODE to avoid overly aggressive derivatives and helps produce smoother learned trajectories.
